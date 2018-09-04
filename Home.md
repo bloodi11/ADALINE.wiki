@@ -1,4 +1,5 @@
 Prosty model sztucznego neuronu liniowego ADALINE. 
+Implementację testowałem dla rozpoznawania kilku wariantów litery "A" w najprostszym systemie alfanumerycznym (plik main.cpp).
 
 # Cechy:
 
@@ -9,6 +10,3 @@ Prosty model sztucznego neuronu liniowego ADALINE.
 -sposób treningu: nadzorowany, dynamiczny - użyta metoda: stochastyczny spadek gradientu (uogólniona reguła DELTA)
 
 -minimalizacja zjawiska "catastrophic interference" dla dynamicznego, seryjnego uczenia neuronu
-
-
-Implementację testowałem dla rozpoznawania kilku wariantów litery "A" (plik main.cpp).
