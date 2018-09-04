@@ -11,4 +11,4 @@ Implementację testowałem dla rozpoznawania kilku wariantów litery "A" w najpr
 
 -użyta metoda treningu: stochastyczny spadek gradientu (uogólniona reguła DELTA)
 
--minimalizacja zjawiska "catastrophic interference" dla dynamicznego, seryjnego uczenia neuronu
+-minimalizacja zjawiska "catastrophic interference" dla dynamicznego, seryjnego uczenia neuronu (prosta implementacja pamięci skojarzeniowej)
