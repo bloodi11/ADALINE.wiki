@@ -6,7 +6,7 @@ Prosty model sztucznego neuronu liniowego ADALINE.
 
 -funkcje aktywacji: step, sigmoid, reLU
 
--sposób treningu: nadzorowany, użyta metoda: reguła DELTA z momentum
+-sposób treningu: nadzorowany, dynamiczny - użyta metoda: stochastyczny spadek gradientu (uogólniona reguła DELTA)
 
 -minimalizacja zjawiska "catastrophic interference" dla dynamicznego, seryjnego uczenia neuronu
 
