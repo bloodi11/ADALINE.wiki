@@ -7,6 +7,8 @@ Implementację testowałem dla rozpoznawania kilku wariantów litery "A" w najpr
 
 -funkcje aktywacji: step, sigmoid, reLU
 
--sposób treningu: nadzorowany, dynamiczny - użyta metoda: stochastyczny spadek gradientu (uogólniona reguła DELTA)
+-rodzaj treningu: nadzorowany, dynamiczny
+
+-użyta metoda treningu: stochastyczny spadek gradientu (uogólniona reguła DELTA)
 
 -minimalizacja zjawiska "catastrophic interference" dla dynamicznego, seryjnego uczenia neuronu
